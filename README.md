@@ -5,7 +5,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:163A63,100:0891B2&height=240&section=header&text=HATIM%20NADIR&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=DATA%20%26%20AI%20ENGINEERING&descSize=19&descAlignY=56" alt="Hatim Nadir - Data and AI Engineering"/>
+
+<img width="100%" src="./banner.svg" alt="Hatim Nadir - Data and AI Engineering"/>
+
 
 ### Engineering reliable data systems. Building intelligent solutions.
 
