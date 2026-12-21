@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081322"/>
+      <stop offset="100%" stop-color="#123B55"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7DD3FC" stroke-width="0.5" opacity="0.12"/>
+    </pattern>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
+  <circle cx="1000" cy="150" r="230" fill="url(#glow)"/>
+
+  <rect x="65" y="46" width="80" height="4" rx="2" fill="#38BDF8"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="65" y="83" fill="#7DD3FC" font-size="15" letter-spacing="5">
+      ENGINEERING PORTFOLIO
+    </text>
+
+    <text x="60" y="151" fill="#F8FAFC" font-size="62" font-weight="700" letter-spacing="2">
+      HATIM NADIR
+    </text>
+
+    <text x="65" y="198" fill="#7DD3FC" font-size="30" font-weight="400">
+      Data &amp; AI Engineering
+    </text>
+
+    <text x="65" y="248" fill="#CBD5E1" font-size="15" letter-spacing="1">
+      DATA ENGINEERING / MACHINE LEARNING / MLOPS / GENERATIVE AI
+    </text>
+  </g>
+
+  <g fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0.5">
+    <path d="M810 75L900 42L990 100L1100 55"/>
+    <path d="M810 75L860 155L990 100L1050 190L1150 145L1100 55"/>
+    <path d="M860 155L820 240L960 260L1050 190L1135 250"/>
+    <path d="M900 42L860 155L960 260"/>
+    <path d="M990 100L1150 145"/>
+    <path d="M1050 190L1100 55"/>
+    <path d="M820 240L990 100L1135 250"/>
+  </g>
+
+  <g fill="#7DD3FC">
+    <circle cx="810" cy="75" r="5"/>
+    <circle cx="900" cy="42" r="5"/>
+    <circle cx="990" cy="100" r="7"/>
+    <circle cx="1100" cy="55" r="5"/>
+    <circle cx="860" cy="155" r="6"/>
+    <circle cx="1050" cy="190" r="7"/>
+    <circle cx="1150" cy="145" r="5"/>
+    <circle cx="820" cy="240" r="5"/>
+    <circle cx="960" cy="260" r="5"/>
+    <circle cx="1135" cy="250" r="5"/>
+  </g>
+
+  <rect x="65" y="278" width="1070" height="1" fill="#38BDF8" opacity="0.3"/>
+</svg>
